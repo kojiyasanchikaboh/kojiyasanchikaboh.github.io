@@ -519,6 +519,22 @@ button.暦_日.選択中 { background: var(--墨); border-color: var(--墨); col
   text-align: right;
 }
 .サイズ.終了 .サイズ_名前 { color: #a59b8f; }
+/* サイズごとの小さな写真（違う写真が2枚以上ある商品だけ。押すと上の大きな写真が切り替わる） */
+.サイズ.写真つき { grid-template-columns: auto 1fr auto; }
+.サイズ_写真 {
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--糀);
+  cursor: pointer;
+}
+.サイズ_写真 img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.サイズ_写真.選択中 { border-color: var(--墨); }
+.サイズ_写真なし { background: none; cursor: default; }
+.サイズ.終了 .サイズ_写真 img { opacity: .5; }
 
 .数量 { display: inline-flex; align-items: center; gap: 4px; }
 .数量_ボタン {
