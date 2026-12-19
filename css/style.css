@@ -57,10 +57,11 @@ a:focus-visible { outline: 3px solid var(--緑); outline-offset: 2px; }
   padding: 16px 16px 6px;
 }
 .筆記体 {
-  margin: 0 0 4px;
-  font-family: 'Homemade Apple', cursive;
-  font-size: 15px;
-  letter-spacing: 0.02em;
+  display: block;
+  margin: 0 auto 6px;
+  width: 250px;
+  max-width: 80%;
+  height: auto;
 }
 .ロゴ {
   display: block;
